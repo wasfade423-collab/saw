@@ -1,0 +1,108 @@
+* {
+    box-sizing: border-box;
+}
+
+.header div {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.header button {
+    display: none;
+}
+
+li {
+    list-style-type: none;
+}
+
+li a {
+    text-decoration: none;
+    transition: all 0.3s ease;
+    color: black;
+    padding: 8px;
+}
+
+li a:hover {
+    border-bottom: 2px solid #777;
+    background-color: rgba(70, 70, 70, 0.2);
+    color: black;
+}
+
+main {
+    max-width: 90vw;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 30px;
+}
+
+section {
+    width: 80%;
+    margin: 0 auto;
+    border: 2px solid #ddd;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 8px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+#projets article {
+    margin: 8px;
+    padding: 8px;
+}
+
+form {
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    gap: 12px;
+    padding: 12px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    border-radius: 8px;
+    outline: none;
+}
+
+input[type="submit"] {
+    cursor: pointer;
+}
+
+footer {
+    background-color: #555;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 20vh;
+    margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+    * {
+        box-sizing: border-box;
+    }
+    nav ul {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+    footer {
+        width: 100%;
+    }
+    section {
+        width: 90%;
+    }
+    main {
+        width: 100vw;
+    }
+}
